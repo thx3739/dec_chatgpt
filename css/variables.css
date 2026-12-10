@@ -1,0 +1,253 @@
+/* =========================================================
+   Figma Variables → CSS Variables
+   Desktop 기본값 / Tablet / Mobile 순서로 반응형 모드 적용
+   ========================================================= */
+
+:root {
+  /* -------------------------
+     Spacing / Desktop
+     ------------------------- */
+  --4: 0.25rem;
+  --8: 0.5rem;
+  --12: 0.75rem;
+  --14: 0.875rem;
+  --16: 1rem;
+  --18: 1.125rem;
+  --24: 1.5rem;
+  --28: 1.75rem;
+  --32: 2rem;
+  --36: 2.25rem;
+  --48: 3rem;
+  --64: 4rem;
+  --96: 6rem;
+
+  /* Radius / Desktop */
+  --radius-xs: var(--8);
+  --radius-m: var(--12);
+  --radius-l: var(--28);
+  --radius-xl: var(--36);
+  --radius-2xl: var(--48);
+  --radius-full: 62.4375rem;
+
+  /* -------------------------
+     Layout / Desktop
+     ------------------------- */
+  --container-width: 80rem;
+  --gap-xs: 0.25rem;
+  --gap-xm: 0.5rem;
+  --gap-m: 1rem;
+  --gap-l: 1.5rem;
+  --gap-xl: 2rem;
+  --gap-2xl: 3rem;
+  --gap-3xl: 4rem;
+  --gap-4xl: 5rem;
+  --margin-header: 9.875rem;
+  --margin-side: 20rem;
+  --screen-width: 120rem;
+
+  /* -------------------------
+     Text Size / Desktop
+     ------------------------- */
+  --font-footer: 1.125rem;
+  --font-4: 1.375rem;
+  --font-3: 1.5rem;
+  --font-header-category: 1.625rem;
+  --font-footer-logo: 1.875rem;
+  --font-menu: 1.875rem;
+  --font-reservation: 2rem;
+  --font-1: 2.25rem;
+  --font-menu-button-text: 2.25rem;
+  --font-sub-end-text: 2.5rem;
+  --font-2: 2.625rem;
+  --font-brand-intro: 2.75rem;
+  --font-main-sub-text: 3.125rem;
+  --font-main-end-text: 3.75rem;
+  --font-main-brand-name: 8.75rem;
+  --font-main-brand-name-under: 9rem;
+
+  /* -------------------------
+     Color
+     ------------------------- */
+  --point-line: #9c9c9c80;
+  --point-line-2: #a6a6a6;
+  --point-red: #d94b54;
+  --point-white: #ffffff;
+  --point-yellow: #f9e6a5;
+  --primary-ivory: #fff8e9;
+  --primary-pink: #f5b7c8;
+  --taps-strawberry-milk: #ffe5ec;
+  --taps-tap: #f37e9e;
+  --text-primary: #795747;
+  --text-secondary: #947b6c;
+
+  /* -------------------------
+     Font Family
+     ------------------------- */
+  --black-han-sans: 'Black Han Sans', sans-serif;
+  --do-hyeon: 'Do Hyeon', sans-serif;
+  --jua: 'Jua', sans-serif;
+  --noto-sans: 'Noto Sans KR', 'Noto Sans', sans-serif;
+
+  /* -------------------------
+     Icon Size / Desktop
+     ------------------------- */
+  --small: 1rem;
+
+  /* 기존 스타일과의 호환을 위한 별칭 */
+  --side-margin: var(--margin-side);
+  --gap-sm: var(--gap-xm);
+  --font-black: var(--black-han-sans);
+  --font-dohyeon: var(--do-hyeon);
+  --font-jua: var(--jua);
+  --font-noto: var(--noto-sans);
+  --font-small: var(--small);
+  --font-body: var(--font-4);
+  --font-section: var(--font-1);
+  --font-main-title: var(--font-main-brand-name);
+}
+
+/* =========================================================
+   Tablet Mode (Figma: 768px)
+   ========================================================= */
+@media (min-width: 601px) and (max-width: 1024px) {
+  :root {
+    /* Spacing */
+    --4: 0.25rem;
+    --8: 0.375rem;
+    --12: 0.75rem;
+    --14: 0.875rem;
+    --16: 1rem;
+    --18: 1.125rem;
+    --24: 1.25rem;
+    --28: 1.5rem;
+    --32: 2rem;
+    --36: 2.25rem;
+    --48: 3rem;
+    --64: 4rem;
+    --96: 6rem;
+
+    /* Radius */
+    --radius-xs: var(--4);
+    --radius-m: var(--8);
+    --radius-l: var(--12);
+    --radius-xl: var(--14);
+    --radius-2xl: 1.25rem;
+    --radius-full: 62.4375rem;
+
+    /* Layout */
+    --container-width: 44rem;
+    --gap-xs: 0.25rem;
+    --gap-xm: 0.5rem;
+    --gap-m: 1rem;
+    --gap-l: 1.25rem;
+    --gap-xl: 1.5rem;
+    --gap-2xl: 2rem;
+    --gap-3xl: 3rem;
+    --gap-4xl: 4rem;
+    --margin-header: 2rem;
+    --margin-side: 2rem;
+    --screen-width: 48rem;
+
+    /* Text Size */
+    --font-footer: 0.625rem;
+    --font-footer-logo: 0.625rem;
+    --font-header-category: 0.625rem;
+    --font-4: 0.875rem;
+    --font-menu: 1.125rem;
+    --font-3: 1.25rem;
+    --font-reservation: 1.25rem;
+    --font-1: 1.5rem;
+    --font-menu-button-text: 1.625rem;
+    --font-sub-end-text: 1.75rem;
+    --font-2: 1.875rem;
+    --font-main-sub-text: 2rem;
+    --font-brand-intro: 2.125rem;
+    --font-main-end-text: 2.5rem;
+    --font-main-brand-name: 6.25rem;
+    --font-main-brand-name-under: 6.25rem;
+
+    /* Icon Size */
+    --small: 0.875rem;
+
+    /* 기존 스타일 호환 별칭 */
+    --side-margin: var(--margin-side);
+    --gap-sm: var(--gap-xm);
+    --font-small: var(--small);
+    --font-body: var(--font-4);
+    --font-section: var(--font-1);
+    --font-main-title: var(--font-main-brand-name);
+  }
+}
+
+/* =========================================================
+   Mobile Mode (Figma: 390px)
+   ========================================================= */
+@media (max-width: 600px) {
+  :root {
+    /* Spacing */
+    --4: 0.25rem;
+    --8: 0.25rem;
+    --12: 0.75rem;
+    --14: 0.875rem;
+    --16: 1rem;
+    --18: 1.125rem;
+    --24: 1.25rem;
+    --28: 1.25rem;
+    --32: 2rem;
+    --36: 2.25rem;
+    --48: 3rem;
+    --64: 4rem;
+    --96: 6rem;
+
+    /* Radius */
+    --radius-xs: var(--4);
+    --radius-m: var(--8);
+    --radius-l: 0.625rem;
+    --radius-xl: var(--12);
+    --radius-2xl: var(--16);
+    --radius-full: 62.4375rem;
+
+    /* Layout */
+    --container-width: 22.375rem;
+    --gap-xs: 0.25rem;
+    --gap-xm: 0.5rem;
+    --gap-m: 0.75rem;
+    --gap-l: 1rem;
+    --gap-xl: 1.25rem;
+    --gap-2xl: 1.5rem;
+    --gap-3xl: 2rem;
+    --gap-4xl: 2.5rem;
+    --margin-header: 1rem;
+    --margin-side: 1rem;
+    --screen-width: 24.375rem;
+
+    /* Text Size */
+    --font-4: 0.75rem;
+    --font-1: 0.875rem;
+    --font-2: 0.875rem;
+    --font-footer: 0.875rem;
+    --font-footer-logo: 0.875rem;
+    --font-header-category: 0.875rem;
+    --font-3: 1rem;
+    --font-reservation: 1.125rem;
+    --font-sub-end-text: 1.25rem;
+    --font-main-end-text: 1.375rem;
+    --font-menu-button-text: 1.5rem;
+    --font-brand-intro: 1.75rem;
+    --font-menu: 1.75rem;
+    --font-main-sub-text: 2rem;
+    --font-main-brand-name: 2.25rem;
+    --font-main-brand-name-under: 2.25rem;
+
+    /* Icon Size */
+    --small: 0.75rem;
+
+    /* 기존 스타일 호환 별칭 */
+    --side-margin: var(--margin-side);
+    --gap-sm: var(--gap-xm);
+    --font-small: var(--small);
+    --font-body: var(--font-4);
+    --font-section: var(--font-1);
+    --font-main-title: var(--font-main-brand-name);
+  }
+}

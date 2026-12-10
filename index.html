@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="디저트를 좋아한다면, 디저트 탐구 동아리와 함께해요!">
+  <title>디저트 탐구 동아리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Do+Hyeon&family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- 상단 고정 메뉴 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="header-logo" href="#home">· 디저트 탐구 동아리 ·</a>
+      <button class="mobile-menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#intro">소개</a><a href="#menu">메뉴</a><a href="#reservation">예약</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- 메인 배너 -->
+    <section class="hero" aria-label="디저트 탐구 동아리 메인 배너">
+      <div class="hero-inner">
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="assets/logo.png" alt="디저트 탐구 동아리 로고">
+        </div>
+        <div class="hero-photo-wrap"><img src="assets/hero-dessert.png" alt="딸기와 크림이 올라간 디저트 모음"></div>
+      </div>
+    </section>
+
+    <!-- 동아리 소개 문구 -->
+    <section class="intro gingham" id="intro">
+      <div class="intro-copy">
+        <p><strong>2026년 12월 3일</strong>, 우리 동아리의 역사가 시작된 날...</p>
+        <p>우리는 오직 디저트를 위해 한 자리에 모였다...</p>
+        <p>충치도 생기고 매일매일 다이어트를 해야 하지만</p>
+        <p>우리는 오늘도 먹는다... 더욱 더 맛있는 디저트를 찾아서...</p>
+      </div>
+    </section>
+
+    <!-- 메뉴: 모바일에서는 Swiper 슬라이더 -->
+    <section class="menu-section paper-section" id="menu">
+      <div class="section-inner">
+        <h2 class="pill-title">MENU</h2>
+        <div class="swiper menu-swiper">
+          <div class="swiper-wrapper">
+            <article class="swiper-slide menu-card">
+              <img src="assets/menu-cake.png" alt="딸기 초코 케이크">
+              <div class="menu-caption"><h3>딸기 초코 케이크 <b>7000원</b></h3><p>달콤한 초코와 딸기의 만남은 언제나 옳다!</p></div>
+            </article>
+            <article class="swiper-slide menu-card">
+              <img src="assets/menu-parfait.png" alt="핑크 파르페">
+              <div class="menu-caption"><h3>핑크 파르페 <b>6500원</b></h3><p>저만의 남을 수 없는 달콤한 디저트</p></div>
+            </article>
+            <article class="swiper-slide menu-card">
+              <img src="assets/menu-pudding.png" alt="푸딩">
+              <div class="menu-caption"><h3>푸딩 <b>4000원</b></h3><p>계란의 가장 맛있는 변신</p></div>
+            </article>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+        <div class="category-grid" aria-label="디저트 카테고리">
+          <a href="#menu" class="category-item"><img src="assets/category-cake.png" alt=""><span>BREADS &amp; CAKES</span></a>
+          <a href="#menu" class="category-item"><img src="assets/category-pudding.png" alt=""><span>PUDDING &amp; PARFAITS</span></a>
+          <a href="#menu" class="category-item"><img src="assets/category-coffee.png" alt=""><span>COFFEE</span></a>
+          <a href="#menu" class="category-item"><img src="assets/category-drink.png" alt=""><span>NON - COFFEE</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 동아리 회원증 -->
+    <section class="members-section" id="members">
+      <div class="section-inner members-inner">
+        <h2 class="pill-title">OUR MEMBERS</h2>
+        <img class="members-board" src="assets/members-board.png" alt="동아리 회원 네 명의 학생증과 스티커 장식">
+      </div>
+    </section>
+
+    <!-- 가입 예약 -->
+    <section class="reservation-section gingham" id="reservation">
+      <div class="section-inner">
+        <h2 class="pill-title">RESERVATION</h2>
+        <div class="reservation-cloud">
+          <div class="reservation-copy">
+            <h3>동아리 회원 모집합니다!</h3>
+            <p>언제나 당신을 기다립니다 !!</p>
+            <a class="join-button" href="mailto:dessert.club@example.com?subject=%EB%8F%99%EC%95%84%EB%A6%AC%20%EA%B0%80%EC%9E%85%20%EB%AC%B8%EC%9D%98">♡ 동아리 가입하기 <small>(예약)</small> ♡</a>
+          </div>
+          <img class="reservation-character" src="assets/reservation-character.png" alt="디저트 탐구 동아리 캐릭터">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#home">· 디저트 탐구 동아리 ·</a>
+      <div class="footer-info"><span>동아리 활동 시간 10:00 - 21:00</span><span>동아리방 위치 초코쿠키 빌딩 3-21</span><span>동아리 비상 연락처 070-8120-7933</span><span>인스타그램 @Dessert_S2</span></div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
